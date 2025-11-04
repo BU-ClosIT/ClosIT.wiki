@@ -92,7 +92,7 @@ Backend Folder structure is as follows \-
 **.**  
 ├── **functions**  
 │   └── **src**  
-│       ├── **model *i****ncludes all classes and types for the backend (some are shared by copy/paste to the frontend)*  
+│       ├── **model** *includes all classes and types for the backend (some are shared by copy/paste to the frontend)*  
 │       ├── **on-request** *includes all https functions that are deployed to firebase cloud services through index.ts*  
 │       ├── **services** utils for interacting with external APIs  
 │       └── **util** *internal utils and helper functions*  
